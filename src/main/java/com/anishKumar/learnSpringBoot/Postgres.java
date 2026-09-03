@@ -5,7 +5,7 @@ import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Component;
 
 @Component("postgres")
-@ConditionalOnProperty(name="db.type",havingValue="mysql")
+@ConditionalOnProperty(name="db.type",havingValue="postgres")
 public class Postgres implements DataBase{
     @Override
     public void save(String user) {
