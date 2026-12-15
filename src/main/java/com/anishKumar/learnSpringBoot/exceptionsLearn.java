@@ -9,6 +9,9 @@ public class exceptionsLearn {
        } catch (NumberFormatException e) {
            System.out.println("reason" + e.getMessage());
        }
+       finally{
+           System.out.println("aya");
+       }
     }
 
 }
